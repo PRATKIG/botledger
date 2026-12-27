@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "botledger"
+version = "0.1.0"
+description = "AI crawler log analyzer: see which AI bots (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) visit your site, which pages they read and where they hit errors. Free Python CLI."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["ai-crawlers", "log-analysis", "gptbot", "seo", "geo", "nginx", "ai-bots", "log-analyzer", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/botledger"
+
+[project.scripts]
+botledger = "botledger.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
